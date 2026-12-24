@@ -1,7 +1,7 @@
 <a href="https://social.smartlinks.live/p/amrelsakaan">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" width="100%" alt="Amr Elsakaan (عمرو السقعان), AI and mobile engineer. Agents, payments, Flutter, iOS, Android.">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <img src="./assets/header-light.svg" width="100%" alt="Amr Elsakaan (عمرو السقعان), AI and mobile engineer. Agents, payments, Flutter, iOS, Android.">
   </picture>
 </a>
 
@@ -70,6 +70,6 @@ flutter pub add hive_ui
 ## What I work with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
-  <img src="./assets/stack-light.svg" width="100%" alt="AI: Claude Code, Codex, MCP, OpenClaw, Hermes. Mobile: Flutter, Dart, Swift, Kotlin, React Native. Payments: payment SDKs, POS, EMV, OWASP. Structure: Clean Architecture, MVVM, Riverpod, BLoC. Delivery: GitHub Actions, Fastlane, Firebase, Azure.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg">
+  <img src="./assets/skills-light.svg" width="100%" alt="AI: Claude Code, Codex, MCP, OpenClaw, Hermes. Mobile: Flutter, Dart, Swift, Kotlin, React Native. Payments: payment SDKs, POS, EMV, OWASP. Structure: Clean Architecture, MVVM, Riverpod, BLoC. Delivery: GitHub Actions, Fastlane, Firebase, Azure.">
 </picture>
